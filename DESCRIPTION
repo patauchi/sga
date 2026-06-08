@@ -1,16 +1,36 @@
 Package: sga
 Type: Package
-Title: What the Package Does (Title Case)
+Title: Spatial Geometric Analysis
 Version: 0.1.0
 Authors@R: c(
     person(
-      "Jane", "Doe",
-      email = "jane@example.com",
+      "P Joser", "Atauchi Rojas",
+      email = "patauchi@gmail.com",
       role = c("aut", "cre")
+    ),
+    person(
+      "Natalie V", "Rondinel Mendoza",
+      role = "aut"
     )
   )
-Description: More about what it does (maybe more than one line).
-    Continuation lines should be indented.
-License: What license is it under?
+Description: Tools for spatial multivariate analysis based on spatially varying
+    covariance structures, estimated by smoothing local covariances across
+    space.
+License: GPL (>= 2)
 Encoding: UTF-8
 LazyData: true
+LinkingTo:
+    Rcpp,
+    RcppArmadillo
+Imports:
+    Rcpp
+Suggests:
+    testthat (>= 3.0.0),
+    expm,
+    GWmodel,
+    ggplot2,
+    viridisLite
+RoxygenNote: 7.3.3
+Roxygen: list(markdown = TRUE)
+Config/testthat/edition: 3
+SystemRequirements: C++17
